@@ -1,0 +1,12 @@
+{
+  "title": "Équerre de piquages DN — outil de traçage pour tuyauteurs (DN 40 à DN 400)",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "creators": [{"name": "colonel-poulpe"}],
+  "description": "<p>Équerre imprimable en 3D pour tracer et centrer des piquages sur des tubes de tuyauterie industrielle. Deux branches perpendiculaires portent des encoches placées à la moitié du diamètre extérieur de référence (EN 10220 série 1 / ISO 4200), repérées directement par DN : DN 40 à DN 350 sur les deux branches, DN 400 sur la branche longue. Les deux arêtes intérieures étant tangentes au tube, les deux encoches d'un même DN donnent deux génératrices espacées de 90°. Utilisation avec un niveau, par rapport à une bride préalablement orientée. Fichiers STL, 3MF et notice PDF inclus.</p><p>Antériorité connue : US4095346A (1978, expiré). Le principe général n'est pas revendiqué. Publication technique destinée à rester librement utilisable par tous.</p><p>EN: 3D-printable pipefitter's square with DN-labelled notches at half the pipe outside diameter, for laying out branch connections 90° apart (DN 40 to DN 400).</p>",
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "language": "fra",
+  "keywords": ["tuyauterie", "pipefitting", "piquage", "équerre", "DN", "impression 3D", "3D printing", "prior art"],
+  "notes": "Empreinte SHA-256 du fichier de conception non publié : voir EMPREINTE.md."
+}
