@@ -1,0 +1,8 @@
+# Fichiers natifs et journaux Fusion : ne jamais publier
+*.f3d
+*.f3z
+*.f2d
+*.log
+# Divers
+.DS_Store
+Thumbs.db
