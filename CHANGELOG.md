@@ -1,5 +1,14 @@
 # Historique des versions / Changelog
 
+## V2.0 — conçue le 09/12/2026 (Autodesk Fusion) · publiée le 15/12/2026
+- Logement pour bulle de niveau intégrée sur la branche longue.
+- Rebord guide pour la pointe du marqueur.
+- Congés sur les arêtes pour éviter de se couper.
+- Géométrie des encoches inchangée (DN 40 → DN 400).
+
+## V1.3 — conçue le 09/12/2026 (Autodesk Fusion) · publiée le 15/12/2026
+- Mêmes évolutions que la V2.0, sans logement de bulle.
+
 ## V1.2.1 — 07/12/2026
 - Archivage sur Zenodo (DOI). Modèle et notice identiques à la V1.2.
 

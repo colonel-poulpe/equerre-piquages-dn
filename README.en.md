@@ -6,7 +6,25 @@
 
 This repository is the **reference technical publication** of the tool. It is published free of charge so that every pipefitter can use, print and improve it. Its publication date on GitHub (Git history and timestamped release) records its public disclosure.
 
-> Current version: **V1.2** — see [CHANGELOG.md](CHANGELOG.md)
+> Current version: **V2.0** — see [CHANGELOG.md](CHANGELOG.md)
+
+## Available versions
+
+| Version | Designed | Features | Files |
+|---|---|---|---|
+| **V2.0** | 2026-12-09 | Pocket for a built-in **spirit-level vial**, **guide lip** for the marker tip, **fillets** on edges to avoid cuts | [STL](stl/equerre-piquages-dn-v2.0.stl) · [3MF](3mf/equerre-piquages-dn-v2.0.3mf) |
+| **V1.3** | 2026-12-09 | Same changes as V2.0, **without the vial pocket** | [STL](stl/equerre-piquages-dn-v1.3.stl) · [3MF](3mf/equerre-piquages-dn-v1.3.3mf) |
+| V1.2 | 2026-11-23 | Reference version described in the PDF manual | [STL](stl/equerre-piquages-dn-v1.2.stl) · [3MF](3mf/equerre-piquages-dn-v1.2.3mf) |
+
+All versions share the same base geometry: 245 × 220 mm footprint, notches at half the outside diameter, DN 40 → DN 350 on both legs and DN 400 on the long leg.
+
+![V2.0 square](photos/vue-3d-v2.0.png)
+
+### What's new in V2.0
+
+- **Built-in spirit level.** A pocket on the long leg holds a bubble vial, so the levelling of step 3 is done on the square itself, without a separate level and without losing contact with the pipe.
+- **Marker guide.** A lip guides the marker tip in line with the notches for a centred, repeatable mark.
+- **Fillets.** Sharp edges are rounded to avoid cuts when handling the tool.
 
 ---
 
@@ -62,7 +80,9 @@ In cross-section, both inside edges are tangent to the pipe. The radii to the co
 4. **Mark both positions.** Mark at the centre of each notch with the same DN. To extend the marks into pipe lines, repeat at a second section keeping the orientation and join matching points.
 5. **Check before cutting.** The arc distance between the two marks is π × OD / 4 (≈ 214.4 mm for OD 273 mm). Also check the branch's position along the pipe.
 
-Full manual (French): [docs/Notice_V1.2.pdf](docs/Notice_V1.2.pdf)
+On V2.0, step 3 uses the built-in vial.
+
+Full manual (French, V1.2, same principle for all versions): [docs/Notice_V1.2.pdf](docs/Notice_V1.2.pdf)
 
 ## Repository contents
 

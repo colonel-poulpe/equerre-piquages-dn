@@ -6,7 +6,27 @@
 
 Ce dépôt est la **publication technique de référence** de l'outil. Il est publié gratuitement pour que tous les tuyauteurs puissent l'utiliser, l'imprimer et l'améliorer. Sa date de publication sur GitHub (historique Git et release horodatée) fait foi de sa divulgation publique.
 
-> Version actuelle : **V1.2** — voir [CHANGELOG.md](CHANGELOG.md)
+> Version actuelle : **V2.0** — voir [CHANGELOG.md](CHANGELOG.md)
+
+## Versions disponibles
+
+| Version | Conçue le | Particularités | Fichiers |
+|---|---|---|---|
+| **V2.0** | 09/12/2026 | Logement pour **bulle de niveau** intégrée, **rebord guide** pour la pointe du marqueur, **congés** sur les arêtes pour éviter de se couper | [STL](stl/equerre-piquages-dn-v2.0.stl) · [3MF](3mf/equerre-piquages-dn-v2.0.3mf) |
+| **V1.3** | 09/12/2026 | Mêmes évolutions que la V2.0, **sans logement de bulle** | [STL](stl/equerre-piquages-dn-v1.3.stl) · [3MF](3mf/equerre-piquages-dn-v1.3.3mf) |
+| V1.2 | 23/11/2026 | Version de référence décrite dans la notice PDF | [STL](stl/equerre-piquages-dn-v1.2.stl) · [3MF](3mf/equerre-piquages-dn-v1.2.3mf) |
+
+Toutes les versions partagent la même géométrie de base : encombrement 245 × 220 mm, encoches au demi-diamètre extérieur, DN 40 → DN 350 sur les deux branches et DN 400 sur la branche longue.
+
+![Équerre V2.0](photos/vue-3d-v2.0.png)
+
+*V2.0 : on distingue le logement de la bulle sur la branche longue.*
+
+### Nouveautés V2.0
+
+- **Bulle de niveau intégrée.** Un logement sur la branche longue reçoit une fiole à bulle. Le contrôle de niveau de l'étape 3 se fait directement sur l'équerre, sans niveau séparé, et sans perdre les deux appuis sur le tube.
+- **Guide de marqueur.** Un rebord guide la pointe du marqueur au droit des encoches, pour un trait centré et répétable.
+- **Congés.** Les arêtes vives sont arrondies pour éviter de se couper en manipulant l'outil.
 
 ---
 
@@ -24,7 +44,7 @@ Ce dépôt est la **publication technique de référence** de l'outil. Il est pu
 - Sur l'arête intérieure de chaque branche, une série d'**encoches repérées directement par leur diamètre nominal (DN)**.
 - Plage commune aux deux branches : **DN 40 à DN 350**. **DN 400** en plus sur la branche longue (V1.2).
 - Diamètres extérieurs de référence : **EN 10220 série 1 / ISO 4200** (inscrits sur l'outil ; ce n'est pas une certification).
-- Encombrement du modèle V1.2 : **245 × 220 × 25 mm** (branche longue × branche courte × épaisseur).
+- Encombrement : **245 × 220 × 25 mm** (V2.0 : +2 mm de rebord) (branche longue × branche courte × épaisseur).
 - Fabrication par **impression 3D** (STL et 3MF fournis).
 
 ### Placement des encoches
@@ -62,7 +82,9 @@ En coupe droite, les deux arêtes intérieures sont tangentes au tube. Les rayon
 4. **Tracer les deux positions.** Marquer au centre de chaque encoche portant le même DN. Pour prolonger les marques en génératrices, répéter à une deuxième section en conservant l'orientation et relier les points homologues.
 5. **Contrôler avant perçage.** La distance entre les deux marques le long de la circonférence vaut π × Ø ext. / 4 (≈ 214,4 mm pour Ø 273 mm). Vérifier aussi la position longitudinale du piquage.
 
-Notice complète : [docs/Notice_V1.2.pdf](docs/Notice_V1.2.pdf)
+Sur la V2.0, l'étape 3 se fait directement avec la bulle intégrée.
+
+Notice complète (V1.2, principe identique pour toutes les versions) : [docs/Notice_V1.2.pdf](docs/Notice_V1.2.pdf)
 
 ## Impression
 
