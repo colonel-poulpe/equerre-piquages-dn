@@ -6,9 +6,11 @@ The native design file (Autodesk Fusion) is **not published**. Its SHA-256 finge
 
 | Fichier / File | Version | Taille / Size | Modifié le / Modified | SHA-256 |
 |---|---|---|---|---|
-| *à compléter* | V2.0 | | | `<empreinte à compléter>` |
-| *à compléter* | V1.3 | | | `<empreinte à compléter>` |
 | `équerre tuyauterie.f3d` | V1.2 | 3 895 818 octets / bytes | 2026-12-07 18:50:38 (Europe/Paris) | `81a4ea19befb623678fc585ac7658d3c2c001d2ea11e308a6ef7bfeeede8159b` |
+
+Les versions V1.3 et V2.0 sont datées par leur publication dans ce dépôt et par la release v2.0 (horodatage GitHub).
+
+V1.3 and V2.0 are dated by their publication in this repository and by the v2.0 release (GitHub timestamp).
 
 Vérification / Check:
 - Windows : `certutil -hashfile <fichier>.f3d SHA256`
